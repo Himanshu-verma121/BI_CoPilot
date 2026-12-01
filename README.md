@@ -2,7 +2,7 @@
 
 BI CoPilot is a full-stack business intelligence assistant that lets users explore connected data by asking questions in natural language. It converts questions into SQL using database schema and conversation context, executes queries through SQLAlchemy, and presents results as tables, charts, and AI-generated explanations.
 
-## Live Application
+## Live Demo
 
 [Open BI CoPilot](https://bi-co-pilot.vercel.app/login)
 
