@@ -12,7 +12,14 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins     = ["http://localhost", "http://localhost:3000", "https://bi-co-pilot.vercel.app", "https://bi-co-pilot-8fy4ocb1h-himanshu-0b16.vercel.app"],
+    allow_origins     = [
+        "http://localhost",
+        "http://localhost:3000",
+        "https://bi-co-pilot.vercel.app",
+        "https://bi-co-pilot-git-main-himanshu-0b16.vercel.app",
+        "https://bi-co-pilot-lwj2khw2r-himanshu-0b16.vercel.app",
+        "https://bi-co-pilot-8fy4ocb1h-himanshu-0b16.vercel.app"
+    ],
     allow_credentials = True,
     allow_methods     = ["*"],
     allow_headers     = ["*"],
