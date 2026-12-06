@@ -24,47 +24,19 @@ BI CoPilot is a full-stack business intelligence assistant that lets users explo
 - Anomaly-detection module in the backend project structure.
 - Docker Compose and Nginx configuration for container and deployment setup.
 
-## Screenshots
+## Demo & Screenshots
 
-### Assistant workspace
+The live application is available above. Screenshots can be added to `docs/images/` using the filenames below.
 
-![Assistant workspace](docs/images/bi-copilot-screen-01.png)
+| Screen | Screenshot file |
+|---|---|
+| Dashboard | `docs/images/dashboard.png` |
+| Natural Language Query | `docs/images/natural-language-query.png` |
+| Sql Results | `docs/images/sql-results.png` |
+| Chart Visualization | `docs/images/chart-visualization.png` |
+| Database Connection | `docs/images/database-connection.png` |
 
-### Natural-language query workspace
-
-![Natural-language query workspace](docs/images/bi-copilot-screen-02.png)
-
-### Query conversation
-
-![Query conversation](docs/images/bi-copilot-screen-03.png)
-
-### Chat interface
-
-![Chat interface](docs/images/bi-copilot-screen-04.png)
-
-### Sign-in page
-
-![Sign-in page](docs/images/bi-copilot-screen-05.png)
-
-### Line chart result
-
-![Line chart result](docs/images/bi-copilot-screen-06.png)
-
-### Query output
-
-![Query output](docs/images/bi-copilot-screen-07.png)
-
-### Bar chart result
-
-![Bar chart result](docs/images/bi-copilot-screen-08.png)
-
-### Database connection
-
-![Database connection](docs/images/bi-copilot-screen-09.png)
-
-### Generated query report
-
-![Generated query report](docs/images/bi-copilot-screen-10.png)
+> **Screenshot setup:** Create the `docs/images/` folder if it does not exist, add the screenshots using these exact filenames, and then embed them here with Markdown image links. No screenshot image files are currently present in this repository's tracked image assets for this demo section.
 
 ## Architecture
 
