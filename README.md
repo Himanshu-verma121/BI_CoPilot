@@ -26,9 +26,17 @@ BI CoPilot is a full-stack business intelligence assistant that lets users explo
 
 ## Screenshots
 
-To add screenshots, open this README on GitHub and click the pencil (**Edit**) button. Drag and drop your screenshots directly into this section. GitHub will upload each image and insert its Markdown link automatically.
+<img width="1882" height="895" alt="Screenshot 2026-10-25 145926" src="https://github.com/user-attachments/assets/801d512e-7c39-40a1-90ce-c4b2e6155f1c" />
+<img width="1867" height="388" alt="Screenshot 2026-10-25 145757" src="https://github.com/user-attachments/assets/d265a1c2-bf1e-4b3b-bda6-f71b1ca35efd" />
+<img width="1914" height="908" alt="Screenshot 2026-10-25 145728" src="https://github.com/user-attachments/assets/4a006c3f-5c98-479d-ab52-c42b0b38ef1c" />
+<img width="1913" height="983" alt="Screenshot 2026-10-25 145648" src="https://github.com/user-attachments/assets/2a442ab5-0313-46db-834e-77481f5075a4" />
+<img width="1917" height="123" alt="Screenshot 2026-10-25 145624" src="https://github.com/user-attachments/assets/47f0821c-2bac-44fe-afb7-11ec350d3912" />
+<img width="1321" height="937" alt="Screenshot 2026-10-25 145601" src="https://github.com/user-attachments/assets/6341dd29-989a-4936-9599-d5261db8b64c" />
+<img width="1581" height="954" alt="Screenshot 2026-10-25 145501" src="https://github.com/user-attachments/assets/37d93749-ca8f-49bb-8c1b-6fa8ec688f82" />
+<img width="1329" height="903" alt="Screenshot 2026-10-25 145425" src="https://github.com/user-attachments/assets/937bf153-c09c-4620-be62-8ee239f58c89" />
+<img width="914" height="969" alt="Screenshot 2026-10-14 151959" src="https://github.com/user-attachments/assets/e8a4e872-05fa-4dd5-88d8-cb67dea620d0" />
+<img width="1886" height="935" alt="Screenshot 2026-11-24 160841" src="https://github.com/user-attachments/assets/ef5db113-af91-48bb-b5c2-9709ba307a45" />
 
-<!-- Drag and drop BI CoPilot screenshots below this line. -->
 
 ## Architecture
 
